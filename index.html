@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Christmas Celebration – Suan Family</title>
+  <meta name="theme-color" content="#f6ecd6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <noscript><style>.reveal,.mat img{opacity:1!important;transform:none!important}.curtain{display:none}body.locked{overflow:auto;height:auto}</style></noscript>
+</head>
+<body class="locked">
+
+  <!-- Reusable hand-drawn decorations -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="velvet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a3243a"/><stop offset="1" stop-color="#4a0a12"/></linearGradient>
+      <symbol id="bow" viewBox="0 0 200 130">
+        <path d="M92 64 L56 122 L76 113 L88 126 L104 70Z" fill="url(#velvet)" stroke="#c9a45c" stroke-width="1.2"/>
+        <path d="M108 64 L144 122 L124 113 L112 126 L96 70Z" fill="url(#velvet)" stroke="#c9a45c" stroke-width="1.2"/>
+        <path d="M100 58 C62 6 8 12 14 56 C18 94 62 88 100 68Z" fill="url(#velvet)" stroke="#c9a45c" stroke-width="1.2"/>
+        <path d="M100 58 C138 6 192 12 186 56 C182 94 138 88 100 68Z" fill="url(#velvet)" stroke="#c9a45c" stroke-width="1.2"/>
+        <path d="M30 52 C50 30 78 38 96 60 M170 52 C150 30 122 38 104 60" stroke="#d9707f" stroke-opacity=".45" stroke-width="3" fill="none"/>
+        <rect x="85" y="46" width="30" height="32" rx="11" fill="url(#velvet)" stroke="#c9a45c" stroke-width="1.5"/>
+      </symbol>
+      <symbol id="tree" viewBox="0 0 120 160">
+        <polygon points="60,0 64,10 74,10 66,16 69,26 60,20 51,26 54,16 46,10 56,10" fill="#c9a45c" stroke="#8a6b2e" stroke-width="1"/>
+        <rect x="52" y="140" width="16" height="18" fill="#5a3a22"/>
+        <path d="M60 20 L94 66 H77 L104 102 H84 L114 140 H6 L36 102 H16 L43 66 H26Z" fill="#2f6b47" stroke="#1d4a31" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M34 72 Q60 86 86 72 M22 108 Q60 126 98 108" stroke="#c9a45c" stroke-width="2" fill="none"/>
+        <circle cx="50" cy="58" r="5" fill="#9b1f33"/><circle cx="70" cy="86" r="5" fill="#c9a45c"/><circle cx="46" cy="94" r="5" fill="#c9a45c"/>
+        <circle cx="60" cy="108" r="5" fill="#9b1f33"/><circle cx="84" cy="124" r="5" fill="#9b1f33"/><circle cx="34" cy="126" r="5" fill="#c9a45c"/><circle cx="62" cy="40" r="4" fill="#9b1f33"/>
+      </symbol>
+      <symbol id="candle" viewBox="0 0 60 150">
+        <path d="M30 4 C41 20 39 33 30 36 C21 33 19 20 30 4Z" fill="#f0a830"/><path d="M30 15 C35 23 34 29 30 31 C26 29 25 23 30 15Z" fill="#fff0b0"/>
+        <rect x="20" y="38" width="20" height="72" fill="#fbf5e6" stroke="#c9a45c" stroke-width="2"/>
+        <path d="M20 52 q4 10 8 0" fill="#fbf5e6" stroke="#c9a45c" stroke-width="1.5"/>
+        <path d="M6 108 H54 L47 122 H13Z" fill="#c9a45c" stroke="#8a6b2e" stroke-width="1.5"/>
+        <rect x="26" y="122" width="8" height="14" fill="#8a6b2e"/><path d="M14 136 H46 L51 148 H9Z" fill="#c9a45c" stroke="#8a6b2e" stroke-width="1.5"/>
+      </symbol>
+      <symbol id="gift" viewBox="0 0 90 90">
+        <rect x="8" y="38" width="74" height="48" fill="var(--b,#9b1f33)" stroke="#4a0a12" stroke-opacity=".4" stroke-width="1.5"/>
+        <rect x="3" y="28" width="84" height="14" fill="var(--b,#9b1f33)" stroke="#4a0a12" stroke-opacity=".4" stroke-width="1.5"/>
+        <rect x="39" y="28" width="12" height="58" fill="#c9a45c"/>
+        <path d="M45 26 C26 4 12 14 24 24 C32 30 40 28 45 26 C50 28 58 30 66 24 C78 14 64 4 45 26Z" fill="none" stroke="#c9a45c" stroke-width="5" stroke-linejoin="round"/>
+        <circle cx="45" cy="26" r="5" fill="#8a6b2e"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Red velvet curtain (tap to open) -->
+  <div class="curtain" id="curtain" role="button" tabindex="0" aria-label="Tap to open the Christmas card">
+    <div class="panel l"></div><div class="panel r"></div>
+    <div class="valance"></div>
+    <div class="curtain-center">
+      <div class="seal"><svg class="bow" viewBox="0 0 200 130" aria-hidden="true"><use href="#bow"/></svg></div>
+      <p class="c-small">The Suan Family</p>
+      <p class="c-open">Tap to Open</p>
+    </div>
+  </div>
+
+  <!-- 1. OPENING COVER -->
+  <header class="cover" id="top">
+    <div class="card">
+      <i class="star fl f1"></i><i class="star fl f2"></i><i class="star fl f3"></i>
+      <div class="crest">
+        <div class="holly" aria-hidden="true"></div>
+        <svg class="bow" viewBox="0 0 200 130" aria-hidden="true"><use href="#bow"/></svg>
+        <div class="holly flip" aria-hidden="true"></div>
+      </div>
+      <div class="cover-body">
+        <h1>CHRISTMAS<br>CELEBRATION</h1>
+        <div class="divider"><span></span><i class="star sm"></i><span></span></div>
+        <p class="subtitle">“A Season of Family, Love &amp; Giving”</p>
+        <p class="date">DECEMBER 28, 2026</p>
+      </div>
+      <div class="scene" aria-hidden="true">
+        <svg class="candle"><use href="#candle"/></svg>
+        <svg class="gift g1"><use href="#gift"/></svg>
+        <svg class="tree"><use href="#tree"/></svg>
+        <svg class="gift g2" style="--b:#1f4d36"><use href="#gift"/></svg>
+        <svg class="candle"><use href="#candle"/></svg>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#letter">SCROLL TO EXPLORE<span class="chev"></span></a>
+  </header>
+
+  <!-- 2. SOLICITATION LETTER -->
+  <section class="sec letter-sec" id="letter">
+    <div class="container narrow">
+      <article class="letter reveal">
+        <div class="l-top">
+          <div class="holly sm" aria-hidden="true"></div>
+          <svg class="bow" viewBox="0 0 200 130" aria-hidden="true"><use href="#bow"/></svg>
+          <div class="holly sm flip" aria-hidden="true"></div>
+        </div>
+        <p class="dear">Dear Kuya Titing &amp; Kuya Toton,</p>
+        <p>Warm greetings!</p>
+        <p>In celebration of this joyful Christmas season, we are organizing a Christmas Family Party on December 28, 2026.</p>
+        <p>In line with this, we would like to humbly ask for your kind support through a cash contribution of any amount to help make our celebration more meaningful and memorable. Any amount you could share would be sincerely appreciated.</p>
+        <p>Thank you so much for your kindness and generosity. May God bless you abundantly, and may you have a Merry Christmas and a prosperous New Year!</p>
+        <p class="resp">Respectfully yours,</p>
+        <p class="from">Suan Family</p>
+        <div class="l-bottom" aria-hidden="true">
+          <svg class="candle"><use href="#candle"/></svg><i class="star sm"></i>
+          <svg class="gift"><use href="#gift"/></svg><i class="star sm"></i>
+          <svg class="candle"><use href="#candle"/></svg>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. ELEVEN FAMILY PHOTO FRAMES -->
+  <section class="sec gallery" id="memories">
+    <div class="container">
+      <h2 class="script reveal">A Christmas Filled With Family, Love &amp; Memories</h2>
+      <div class="divider reveal"><span></span><i class="star sm"></i><span></span></div>
+      <div class="grid">
+        <figure class="frame reveal"><div class="mat" data-path="images/family-1.jpg"><img src="images/family-1.jpg" alt="Suan family photo 1"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-2.jpg"><img src="images/family-2.jpg" alt="Suan family photo 2" loading="lazy"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-3.jpg"><img src="images/family-3.jpg" alt="Suan family photo 3" loading="lazy"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-4.jpg"><img src="images/family-4.jpg" alt="Suan family photo 4" loading="lazy"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-5.jpg"><img src="images/family-5.jpg" alt="Suan family photo 5" loading="lazy"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-6.jpg"><img src="images/family-6.jpg" alt="Suan family photo 6" loading="lazy"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-7.jpg"><img src="images/family-7.jpg" alt="Suan family photo 7" loading="lazy"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-8.jpg"><img src="images/family-8.jpg" alt="Suan family photo 8" loading="lazy"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-9.jpg"><img src="images/family-9.jpg" alt="Suan family photo 9" loading="lazy"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-10.jpg"><img src="images/family-10.jpg" alt="Suan family photo 10" loading="lazy"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-11.jpg"><img src="images/family-11.jpg" alt="Suan family photo 11" loading="lazy"></div></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GCASH CONTRIBUTION -->
+  <section class="sec gcash" id="gcash">
+    <div class="container narrow">
+      <div class="holly sm center reveal" aria-hidden="true"></div>
+      <h2 class="title reveal">SHARE YOUR CHRISTMAS BLESSINGS</h2>
+      <div class="divider reveal"><span></span><i class="star sm"></i><span></span></div>
+      <p class="intro reveal">For those who wish to extend their support, you may send your contribution through GCash. Any amount, big or small, is sincerely appreciated. Thank you for being part of our family's Christmas celebration, even from afar!</p>
+
+      <div class="pay reveal">
+        <p class="label">GCASH NUMBER</p>
+        <p class="number" id="gnum">09923944129</p>
+        <button type="button" class="copy" id="copyBtn">Copy Number</button>
+        <div class="rule"></div>
+        <p class="label">SCAN TO SEND YOUR CONTRIBUTION</p>
+        <div class="qr"><img src="images/gcash-qr.png" alt="GCash QR code for contributions"></div>
+        <p class="hint">Scan the QR code using your GCash app or manually enter the GCash number above to send your contribution.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FINAL CLOSING -->
+  <footer class="sec closing" id="closing">
+    <div class="branch left"></div><div class="branch right"></div>
+    <i class="star fl f1"></i><i class="star fl f3"></i>
+    <div class="container narrow">
+      <div class="crest">
+        <div class="holly sm" aria-hidden="true"></div>
+        <svg class="bow" viewBox="0 0 200 130" aria-hidden="true"><use href="#bow"/></svg>
+        <div class="holly sm flip" aria-hidden="true"></div>
+      </div>
+      <p class="reveal">May this Christmas bring our family more reasons to smile, more memories to treasure, and more blessings to share.</p>
+      <p class="reveal">No matter how far apart we may be, the love of family will always bring us together.</p>
+      <div class="divider gold reveal"><span></span><i class="star sm"></i><span></span></div>
+      <h2 class="merry reveal">MERRY CHRISTMAS!</h2>
+      <p class="with reveal">With love,</p>
+      <p class="sign reveal">Suan Family</p>
+      <div class="scene reveal" aria-hidden="true">
+        <svg class="gift g1"><use href="#gift"/></svg>
+        <svg class="candle"><use href="#candle"/></svg>
+        <svg class="tree"><use href="#tree"/></svg>
+        <svg class="candle"><use href="#candle"/></svg>
+        <svg class="gift g2" style="--b:#1f4d36"><use href="#gift"/></svg>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
